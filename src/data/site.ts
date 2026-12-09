@@ -26,7 +26,7 @@ export const site = {
     text: "Toddler, preschool, JK and SK, plus PA days, March break and summer camp.",
   },
   cwelcc: {
-    text: "Proudly enrolled in CWELCC, fee subsidy is available.",
+    text: "Proudly enrolled in CWELCC. Fee subsidy is available.",
     url: "https://www.york.ca/support/childrens-services/child-care-information-parents",
   },
   social: [
