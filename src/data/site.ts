@@ -17,8 +17,7 @@ export const site = {
   ],
   // Program hours, shown on each age-group page.
   programHours: [
-    { label: "Full-time", times: ["7:30am to 6:00pm"] },
-    { label: "Part-time", times: ["9:00am to 12:00pm", "1:30pm to 4:30pm"] },
+    { label: "Monday to Friday", times: ["7:30am to 6:00pm"] },
   ],
   // Shown in the band under the home page hero. Update this when spaces change.
   availability: {
