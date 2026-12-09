@@ -507,3 +507,21 @@ input[type="submit"]:hover, .button:hover { background: var(--leaf); border-colo
 }
 /* Don't float over the open mobile menu. */
 body:has(.nav[data-open]) .to-top { visibility: hidden; opacity: 0; }
+
+/* ---------- Playful hover motion (off when the visitor prefers reduced motion) ---------- */
+@keyframes bounce-pop { 0%, 100% { transform: translateY(0); } 35% { transform: translateY(-0.45rem); } 65% { transform: translateY(0.05rem); } }
+@keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-9deg); } 75% { transform: rotate(9deg); } }
+@media (prefers-reduced-motion: no-preference) {
+  .btn { transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.15s, color 0.15s, border-color 0.15s; }
+  .btn:hover { transform: translateY(-3px); }
+  .btn:active { transform: translateY(0); }
+  .room { transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1); }
+  .room:hover { transform: translateY(-6px); }
+  .brand img { transition: transform 0.2s; }
+  .brand:hover img { animation: wiggle 0.5s; }
+  .facts dt:hover .ficon, .ficon:hover { animation: bounce-pop 0.55s; }
+  .weeks h3:hover img { animation: bounce-pop 0.55s; }
+  .gallery img { transition: transform 0.25s, box-shadow 0.25s; }
+  .gallery img:hover { transform: scale(1.03) rotate(-0.6deg); box-shadow: 0 0.6rem 1.4rem rgb(0 0 0 / 0.18); }
+  .to-top:hover { transform: translateY(-3px); }
+}
